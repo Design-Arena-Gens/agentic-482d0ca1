@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-brand-light text-slate-900;
+}
+
+a {
+  @apply transition-colors duration-200;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold uppercase tracking-[0.18em] text-brand-light shadow-card transition hover:-translate-y-0.5 hover:bg-slate-800 hover:shadow-xl;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-full border border-slate-900 px-6 py-3 text-sm font-semibold uppercase tracking-[0.18em] text-slate-900 transition hover:-translate-y-0.5 hover:bg-slate-900 hover:text-brand-light;
+}
+
+.pill {
+  @apply inline-flex items-center rounded-full bg-white/60 px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-700 backdrop-blur;
+}
